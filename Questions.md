@@ -50,5 +50,15 @@ I do the following to gain more abilities.
 * We identify needs by drafting and verifying hypotheses based on user reactions such as quantitative and qualitative data.
 
 ## 3.What are the most important things to look for when reviewing another team member's code
- 
+ テストがしやすく、可読性が高いコードであるかを最も重要とします。
 
+***
+The most important thing is whether the code is easy to test and highly readable.
+
+## 4.When you're not writing code, what do you do for fun?
+新しい知識、他人の考え、価値観を得ることや新しい体験をすること
+
+
+***
+
+Getting new knowledge, thinking of others, values, and new experiences
