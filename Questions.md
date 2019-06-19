@@ -115,5 +115,5 @@ The view area is responsible for implementing the logic related to the output of
 
 ***
 
-A test that verifies that, when you've fixed the code, the part that used to work properly is not broken or affected.
+Regression test is a test that verifies that when you modify the code, there are no problems or effects in the parts that previously worked properly.
 
