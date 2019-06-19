@@ -9,13 +9,46 @@
 * ビルド、デプロイ、テスト、リリースのデプロイメントパイプラインを標準化、自動化すること。
 * また、リリース後にユーザーからどのような反響があり、それをどうサービスに取り入れていくかをビジネスサイドと連携していくことが重要だと思います。
 
+### 好むツールとユーティリティ
+Git,GitHub,IntelliJ IDEA,RubyMine,RSpec,Docker, Slack
+
 ***
 
 ### Ideal development process
-Development style (DevOps) that captures user needs while securing speed and quality
+Development style (DevOps) that captures user needs while securing speed and quality.
 ### Why
 Because it is important how quickly products and services reflect needs in a highly competitive market environment.
 ### How to achieve this ideal development process.
 * It is necessary to eliminate personal factors that are prone to work errors and work quality variations.
 * Standardize and automate build, deploy, test and release deployment pipelines.
 * Also, I think it is important to work with the business side to know what kind of response has been received from users after the release and how to incorporate it into the service.
+
+### Preferred tools and utilities
+Git,GitHub,IntelliJ IDEA,RubyMine,RSpec,Docker, Slack
+
+## 2. What distinguishes a great software developer from a good one? What do you do on a regular basis to attain and maintain those qualities?
+
+### 優れたソフトウェア開発者以下の能力があると思っています。
+* 解決したい問題に合わせて適材適所の技術をつかうこと。
+* メンバーがやりたいこと、サービスの方向性を正しく理解する。
+* 他者を巻き込みながらユーザーの二ーズを把握した開発、改善ができること。
+
+私は以上の能力獲得するために以下のことをしています。
+* 適材適所の技術を使用するためには、幅広い知識が必要だと思います。そのため私は常に新しい知識の獲得に努めています。
+* オフライン、オンラインでの意思疎通の仕組みを構築することで、様々な部門と連携し方向性を定期的に確認しています。
+* 定量的、定性的データといったユーザーの反応を基に仮説の立案、検証をおこなうことで、ニーズの把握をしています。
+
+
+***
+* Use the right person in the right place according to the problem you want to solve.
+* Understand exactly what members want to do and the direction of the service.
+* Being able to develop and improve the needs of the user while involving others.
+
+I do the following to gain more abilities.
+* I think you need a wide range of knowledge to use the right technology. Therefore I always try to acquire new knowledge.
+* By establishing an offline and online communication system, we regularly check the direction in cooperation with various departments.
+* We identify needs by drafting and verifying hypotheses based on user reactions such as quantitative and qualitative data.
+
+## 3.What are the most important things to look for when reviewing another team member's code
+ 
+
