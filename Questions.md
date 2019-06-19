@@ -62,3 +62,19 @@ The most important thing is whether the code is easy to test and highly readable
 ***
 
 Getting new knowledge, thinking of others, values, and new experiences
+
+## 4. In what way would you be a great addition to the team? In other words, tell us anything about yourself that you'd like us to know.
+
+ビジネスの関心ごとを正しく理解し、発展性、柔軟性の優れた疎結合のシステムを開発することができます。
+DDDの開発経験を持っていること。
+また、広告運用を中心としたWebマーケティングの実務経験で得た、顧客への解像度をあげることで、ユーザー目線で常に考え、必要な機能なのか、より良い実現手法はないのかを考えることが出来ます。
+SPAやマイクロサービスの流行の中、RESTful API設計/開発/テスト/リリースの経験があること。
+私は、今までのJava,Rubyの言語を軸に様々な言語に触れてきたため、キャッチアップ能力が高いこと。
+また現在、Vue.js,Swiftの言語習得したいと考えています。
+
+***
+I can correctly understand each business interest and develop a highly flexible, flexible, and loosely coupled system
+I have DDD development experience
+In addition, by raising the resolution to the customer gained from the practical experience of WeB marketing focusing on advertisement operation, it is possible to always think from the user's perspective and think whether there is a better function or a necessary function.
+I have experience in RESTful API design/development/test/release in the trend of SPA and microservice
+Because I have touched various languages centering on the previous Java and Ruby languages, I have a high ability to catch up. I also want to learn the language of Vue.js, Swift now.
