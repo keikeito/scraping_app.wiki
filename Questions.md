@@ -60,7 +60,6 @@ The most important thing is whether the code is easy to test and highly readable
 ## 4.When you're not writing code, what do you do for fun?
 新しい知識、他人の考え、価値観を得ることや新しい体験をすること
 
-
 ***
 
 Getting new knowledge, thinking of others, values, and new experiences
@@ -75,8 +74,8 @@ SPAやマイクロサービスの流行の中、RESTful API設計/開発/テス�
 また現在、Vue.js,Swiftの言語習得したいと考えています。
 
 ***
-I can correctly understand each business interest and develop a highly flexible, flexible, and loosely coupled system
-I have DDD development experience
+I can correctly understand each business interest and develop a highly flexible, flexible, and loosely coupled system.
+I have DDD development experience.
 In addition, by raising the resolution to the customer gained from the practical experience of WeB marketing focusing on advertisement operation, it is possible to always think from the user's perspective and think whether there is a better function or a necessary function.
 I have experience in RESTful API design/development/test/release in the trend of SPA and microservice
 Because I have touched various languages centering on the previous Java and Ruby languages, I have a high ability to catch up. I also want to learn the language of Vue.js, Swift now.
@@ -94,3 +93,26 @@ stackは、タックは最後に入れたデータを最初に取り出すデー
 There is a difference in the data structure.
 the queue is a data structure FIFO (First In First Out) that first fetches the data entered the first
 stack is a data structure LIFO (Last In First Out) where tuck first fetches the last data entered
+
+## What is MVC and when would we consider using it?
+MVCはモデル、ビュー、コントローラーの3つのパッケージが存在するレイヤ構造パターン。
+3つのパッケージには役割があり、その役割別にコードを記載する。
+モデルレイヤには、ドメインロジックと技術的なロジックを実装する。
+コントローラーレイヤには、モデルとビューを操作して任意の処理を実行する責務を持つ。
+例えば、HTTPなどの入力を受け取りモデルレイヤ、ビューエリアが利用可能な値に変換する、モデルを操作する。
+ビューエリアは、HTML, JSON など、サーバの出力に関するロジックを実装する責務を持つ。
+
+***
+MVC is a layer structure pattern in which three packages of model, view, and controller exist.
+The three packages have roles and write codes for each role.
+In the model layer, implement domain logic and technical logic.
+The controller layer is responsible for manipulating the model and view and performing arbitrary processing.
+For example, it manipulates a model that receives input such as HTTP and converts it to a model layer, a view area can use available values.
+The view area is responsible for implementing the logic related to the output of the server, such as HTML, JSON, etc.
+
+## What is a regression test?
+コードを修正した際に、以前まで正常に機能していた部分に不具合や影響が出ていないかを検証するテストのこと。
+
+***
+
+コードを修正した際に、以前まで正常に機能していた部分に不具合や影響が出ていないかを検証するテストのこと。
