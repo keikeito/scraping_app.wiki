@@ -1,3 +1,5 @@
+# Mandatory Questions
+
 ##  1. Describe your ideal development process. How do you want to work on a daily, weekly and monthly basis? How do you want to work with other developers and project stakeholders? What tools and utilities do you prefer to use personally and as a team.
 
 ### 理想的な開発プロセス
@@ -78,3 +80,17 @@ I have DDD development experience
 In addition, by raising the resolution to the customer gained from the practical experience of WeB marketing focusing on advertisement operation, it is possible to always think from the user's perspective and think whether there is a better function or a necessary function.
 I have experience in RESTful API design/development/test/release in the trend of SPA and microservice
 Because I have touched various languages centering on the previous Java and Ruby languages, I have a high ability to catch up. I also want to learn the language of Vue.js, Swift now.
+
+# Choose Your Own (Three) Questions
+
+## What is the difference between a queue and a stack?
+データ構造に違いがある。
+queueは、最初に入れたデータを最初に取り出すデータ構造FIFO（First In First Out、先入れ先出し）
+stackは、タックは最後に入れたデータを最初に取り出すデータ構造LIFO（Last In First Out、後入れ先出し）
+
+
+***
+
+There is a difference in the data structure.
+the queue is a data structure FIFO (First In First Out) that first fetches the data entered the first
+stack is a data structure LIFO (Last In First Out) where tuck first fetches the last data entered
