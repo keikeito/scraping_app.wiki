@@ -115,4 +115,5 @@ The view area is responsible for implementing the logic related to the output of
 
 ***
 
-コードを修正した際に、以前まで正常に機能していた部分に不具合や影響が出ていないかを検証するテストのこと。
+A test that verifies that, when you've fixed the code, the part that used to work properly is not broken or affected.
+
