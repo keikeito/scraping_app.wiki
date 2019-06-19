@@ -30,7 +30,7 @@ Git,GitHub,IntelliJ IDEA,RubyMine,RSpec,Docker, Slack
 
 ## 2. What distinguishes a great software developer from a good one? What do you do on a regular basis to attain and maintain those qualities?
 
-### 優れたソフトウェア開発者以下の能力があると思っています。
+優れたソフトウェア開発者以下の能力があると思っています。
 * 解決したい問題に合わせて適材適所の技術をつかうこと。
 * メンバーがやりたいこと、サービスの方向性を正しく理解する。
 * 他者を巻き込みながらユーザーの二ーズを把握した開発、改善ができること。
@@ -42,6 +42,7 @@ Git,GitHub,IntelliJ IDEA,RubyMine,RSpec,Docker, Slack
 
 
 ***
+I think that there is less ability than a good software developer.
 * Use the right person in the right place according to the problem you want to solve.
 * Understand exactly what members want to do and the direction of the service.
 * Being able to develop and improve the needs of the user while involving others.
@@ -82,7 +83,7 @@ Because I have touched various languages centering on the previous Java and Ruby
 
 # Choose Your Own (Three) Questions
 
-## What is the difference between a queue and a stack?
+## 1. What is the difference between a queue and a stack?
 データ構造に違いがある。
 queueは、最初に入れたデータを最初に取り出すデータ構造FIFO（First In First Out、先入れ先出し）
 stackは、タックは最後に入れたデータを最初に取り出すデータ構造LIFO（Last In First Out、後入れ先出し）
@@ -94,7 +95,7 @@ There is a difference in the data structure.
 the queue is a data structure FIFO (First In First Out) that first fetches the data entered the first
 stack is a data structure LIFO (Last In First Out) where tuck first fetches the last data entered
 
-## What is MVC and when would we consider using it?
+## 2. What is MVC and when would we consider using it?
 MVCはモデル、ビュー、コントローラーの3つのパッケージが存在するレイヤ構造パターン。
 3つのパッケージには役割があり、その役割別にコードを記載する。
 モデルレイヤには、ドメインロジックと技術的なロジックを実装する。
@@ -110,7 +111,7 @@ The controller layer is responsible for manipulating the model and view and perf
 For example, it manipulates a model that receives input such as HTTP and converts it to a model layer, a view area can use available values.
 The view area is responsible for implementing the logic related to the output of the server, such as HTML, JSON, etc.
 
-## What is a regression test?
+## 3. What is a regression test?
 コードを修正した際に、以前まで正常に機能していた部分に不具合や影響が出ていないかを検証するテストのこと。
 
 ***
